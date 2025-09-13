@@ -1,0 +1,87 @@
+/* src/components/AnalysisDisplay.css */
+.analysis-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.summary-card, .detail-card {
+  background-color: var(--surface);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.summary-card {
+  text-align: center;
+}
+.summary-card p {
+  color: var(--text-secondary);
+  max-width: 400px;
+  margin: 1rem auto 0;
+}
+
+.score-circle-container {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 1rem auto;
+}
+
+.score-svg {
+  transform: rotate(-90deg);
+}
+
+.score-bg, .score-fg {
+  fill: none;
+  stroke-width: 10;
+}
+
+.score-bg {
+  stroke: var(--border);
+}
+
+.score-fg {
+  stroke: var(--success);
+  stroke-linecap: round;
+}
+
+.score-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.detail-card ul {
+  padding-left: 0;
+  list-style-type: none;
+  margin: 0;
+}
+
+.detail-card li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.detail-card li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}
